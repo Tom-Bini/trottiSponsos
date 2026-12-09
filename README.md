@@ -18,3 +18,5 @@ Informations globales :
 - La colonne Ingé booléenne dans le csv c'est pour envoyer le bon dossier de sponsoring dans le mail. Update : en mettant "en" dans cette colonne ça envoie le dossier et le mail en anglais
 
 - Evitez d'envoyer + de 50 mails par jour, et si possible augmentez le temps d'intervalles entre l'envoi des mails pour éviter de vous faire flag votre adresse mail comme spam.
+
+Faites gaffe à pas push votre clef privée liée à votre email sur github
